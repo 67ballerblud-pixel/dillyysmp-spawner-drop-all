@@ -1,0 +1,9 @@
+name: DillyyDropAll
+version: 1.0
+main: me.dillyy.dropall.DropAll
+api-version: "1.21"
+depend: [UltimateDonutSmp]
+permissions:
+  dillyydropall.use:
+    description: Use the Drop All button in spawner storage
+    default: true

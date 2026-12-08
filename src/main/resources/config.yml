@@ -1,0 +1,17 @@
+prefix: "&c[DropAll] "
+# How many confirmation screens before dropping. Screen N says "are you" + "really " x N + "sure".
+confirmations: 2
+# Click delay (ms) after a confirmation screen opens, to stop double-click mistakes.
+click-delay-ms: 500
+# Safety cap: max item stacks dropped per use (huge drops lag the server). Rest stays stored.
+max-item-stacks: 3000
+confirm-title: "&8Drop All - Confirm {level}/{max}"
+button:
+  slot: 50
+  material: TNT
+  title: "&c&lDROP ALL"
+  lore:
+    - "&7Drop &feverything &7stored on the ground"
+    - "&7(all pages)."
+    - ""
+    - "&eRequires confirmation."
